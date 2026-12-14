@@ -96,7 +96,10 @@ def main():
     except urllib.error.URLError as e:
         raise SystemExit("Image not reachable: %s (%s)" % (image_url, e))
 
-    token = os.environ["IG_ACCESS_TOKEN"]
+    token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+    if not token:
+        print("No IG_ACCESS_TOKEN secret yet. Waiting quietly; see SETUP.md step 2.")
+        return 0
     print("Posting %s (%d/%d)" % (item_id, i + 1, len(items)))
     created = post("me/media", {"image_url": image_url, "caption": caption, "access_token": token})
     cid = created["id"]
