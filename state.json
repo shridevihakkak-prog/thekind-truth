@@ -1,7 +1,14 @@
 {
- "next_index": 0,
- "day": "",
+ "next_index": 1,
+ "day": "2026-12-15",
  "posted_today": 0,
- "last_post_utc": "",
- "log": []
+ "last_post_utc": "2026-12-15 10:09",
+ "log": [
+  {
+   "id": "KT-01AM",
+   "media_id": "18053950706827891",
+   "utc": "2026-12-15 10:09",
+   "forced": true
+  }
+ ]
 }
